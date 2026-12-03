@@ -1,7 +1,7 @@
 {
   "name": "@react-native-ohos/react-native-xlog",
   "version": "0.5.1-beta.1",
-  "description": "Wecha's Xlog framework for react-native",
+  "description": "WeChat's Xlog framework for react-native",
   "main": "index.js",
   "scripts": {
     "pack": "npm pack",
@@ -20,7 +20,10 @@
   "keywords": [
     "xlog",
     "mars",
-    "react-native"
+    "react-native",
+    "harmony",
+    "ohos",
+    "rnoh"
   ],
   "author": "EngsSH <sh9701403@gmail.com>",
   "license": "MIT",

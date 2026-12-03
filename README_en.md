@@ -6,11 +6,11 @@
 
 This project is based on [react-native-xlog](https://www.npmjs.com/package/react-native-xlog).
 
-This third-party library has been migrated to Gitcode and is now available for direct download from npm, the new package name is: `@react-native-ohos/react-native-xlog`, the version correspondence details are as follows:
+This third-party library is available for direct download from npm, the new package name is: `@react-native-ohos/react-native-xlog`, the version correspondence details are as follows:
 
 | Name | Version(Npm Address) | Release Information | Supported RN Version | Supported Autolink | Compile API Version | Community Baseline Version | Source code address |
 | - | - | - | - | - | - | - | - |
-| @react-native-ohos/react-native-xlog | [~ 0.5.1 (In development)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog) | [GitHub Releases](https://github.com/react-native-oh-library/react-native-xlog/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | Yes | API12+ | 0.6.1 | [master](https://github.com/react-native-oh-library/react-native-xlog) |
+| @react-native-ohos/react-native-xlog | [~ 0.5.1 (In development)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog) | [GitHub Releases](https://github.com/react-native-oh-library/react-native-xlog/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | Yes | API12+ | 0.6.1 | [master](https://github.com/react-native-oh-library/react-native-xlog) |
 
 ## Introduction
 
@@ -43,7 +43,7 @@ yarn add @react-native-ohos/react-native-xlog
 
 | | Supported Autolink | Supported RN Version |
 | - | - | - |
-| ~0.5.1 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* |
+| ~0.5.1 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* |
 
 Projects using AutoLink need to be configured according to this document, AutoLink framework guide: https://gitcode.com/CPF-RN/ohos_react_native/blob/master/docs/en/Autolinking.md
 
@@ -63,7 +63,7 @@ For more information about the purpose of this field, please refer to the [offic
 ```json5
 {
   "overrides": {
-    "@rnoh/react-native-openharmony": "~0.84.2" // 0.84 project; use the matching RNOH version for other framework versions
+    "@rnoh/react-native-openharmony": "~0.86.1" // 0.86 project; use the matching RNOH version for other framework versions
     // "@rnoh/react-native-openharmony" : "./react_native_openharmony.har" // path to a local har package
     // "@rnoh/react-native-openharmony" : "./react_native_openharmony" // path to source code
   }
@@ -212,10 +212,11 @@ To use this library, you need the correct React-Native and RNOH versions, plus t
 
 The following environments have been verified:
 
-1. RNOH: 0.84.2; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM: 6.0.0.120 SP7.
-2. RNOH: 0.82.1; SDK: HarmonyOS API Version 21 Release SDK; IDE: DevEco Studio 6.0.1.260; ROM: 6.0.0.130.
-3. RNOH: 0.77.18-1; SDK: HarmonyOS 6.0.2.57 (API Version 22); IDE: DevEco Studio 6.0.1.112; ROM: 5.1.1.45.
-4. RNOH: 0.72.133-1; SDK: HarmonyOS 6.0.2.57 (API Version 22); IDE: DevEco Studio 6.0.1.112; ROM: 5.0.0.102.
+1. RNOH: 0.86.1; SDK: HarmonyOS 26.0.0 Release SDK; IDE: DevEco Studio 26.0.0 Release; ROM:7.0.0.100 SP9.
+2. RNOH: 0.84.2; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM: 6.0.0.120 SP7.
+3. RNOH: 0.82.1; SDK: HarmonyOS API Version 21 Release SDK; IDE: DevEco Studio 6.0.1.260; ROM: 6.0.0.130.
+4. RNOH: 0.77.18-1; SDK: HarmonyOS 6.0.2.57 (API Version 22); IDE: DevEco Studio 6.0.1.112; ROM: 5.1.1.45.
+5. RNOH: 0.72.133-1; SDK: HarmonyOS 6.0.2.57 (API Version 22); IDE: DevEco Studio 6.0.1.112; ROM: 5.0.0.102.
 
 ### Permission Requirements
 

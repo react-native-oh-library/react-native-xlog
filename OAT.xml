@@ -132,6 +132,9 @@
                 <filteritem type="filepath" name="example/harmony/entry/src/main/resources/base/media/.*" desc="示例应用图片" />
                 <filteritem type="filepath" name="jest/coverage/.*" desc="测试覆盖率生成文件" />
                 <filteritem type="filename" name="*.tgz" desc="npm 打包产物" />
+                <filteritem type="filepath" name="example/src/XLogTest.tsx" desc="示例页面，OAT 按内容误判为二进制" />
+                <filteritem type="filepath" name="harmony/rn_xlog/src/main/ets/RNXLogModule.ets" desc="ArkTS 源码，OAT 按内容误判为二进制" />
+                <filteritem type="filepath" name="harmony/rn_xlog/src/main/ets/RNXLogPackage.ets" desc="ArkTS 源码，OAT 按内容误判为二进制" />
             </filefilter>
             <filefilter name="thirdPartyLibrariesFilter" desc="预编译第三方依赖">
                 <filteritem type="filepath" name="harmony/rn_xlog/libs/arm64-v8a/libmarsxlog.so" desc="Mars Xlog 预编译依赖，来源见 README.OpenSource" />

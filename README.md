@@ -6,11 +6,11 @@
 
 本项目基于 [react-native-xlog](https://www.npmjs.com/package/react-native-xlog) 开发。
 
-该第三方库的仓库已迁移至 Gitcode，且支持直接从 npm 下载，新的包名为：`@react-native-ohos/react-native-xlog`，版本所属关系如下：
+该第三方库支持直接从 npm 下载，新的包名为：`@react-native-ohos/react-native-xlog`，版本所属关系如下：
 
 | 三方库名称 | 三方库版本(npm地址) | 发布信息 | 支持RN版本 | Autolink | 编译API版本 | 社区基线版本 | 源码地址 |
 | - | - | - | - | - | - | - | - |
-| @react-native-ohos/react-native-xlog | [~ 0.5.1 (开发中)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog) | [GitHub Releases](https://github.com/react-native-oh-library/react-native-xlog/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | 是 | API12+ | 0.6.1 | [master](https://github.com/react-native-oh-library/react-native-xlog) |
+| @react-native-ohos/react-native-xlog | [~ 0.5.1 (开发中)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog) | [GitHub Releases](https://github.com/react-native-oh-library/react-native-xlog/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | 是 | API12+ | 0.6.1 | [master](https://github.com/react-native-oh-library/react-native-xlog) |
 
 ## 简介
 
@@ -43,7 +43,7 @@ yarn add @react-native-ohos/react-native-xlog
 
 | | 是否支持autolink | RN框架版本 |
 | - | - | - |
-| ~0.5.1 | 是 | 0.72.* / 0.77.* / 0.82.* / 0.84.* |
+| ~0.5.1 | 是 | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* |
 
 使用AutoLink的工程需要根据该文档配置，Autolink框架指导文档：https://gitcode.com/CPF-RN/ohos_react_native/blob/master/docs/zh-cn/Autolinking.md
 
@@ -62,7 +62,7 @@ yarn add @react-native-ohos/react-native-xlog
 ```json5
 {
   "overrides": {
-    "@rnoh/react-native-openharmony": "~0.84.2" // 0.84 工程;其他框架版本使用对应的 RNOH 版本
+    "@rnoh/react-native-openharmony": "~0.86.1" // 0.86 工程;其他框架版本使用对应的 RNOH 版本
     // "@rnoh/react-native-openharmony" : "./react_native_openharmony.har" // 指向本地 har 包的路径
     // "@rnoh/react-native-openharmony" : "./react_native_openharmony" // 指向源码路径
   }
@@ -210,10 +210,11 @@ ohpm install
 
 在以下版本验证通过：
 
-1. RNOH: 0.84.2; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM: 6.0.0.120 SP7;
-2. RNOH: 0.82.1; SDK: HarmonyOS API Version 21 Release SDK; IDE: DevEco Studio 6.0.1.260; ROM: 6.0.0.130;
-3. RNOH：0.77.18-1; SDK：HarmonyOS 6.0.2.57 (API Version 22); IDE：DevEco Studio 6.0.1.112; ROM：5.1.1.45;
-4. RNOH：0.72.133-1; SDK：HarmonyOS 6.0.2.57 (API Version 22); IDE：DevEco Studio 6.0.1.112; ROM：5.0.0.102;
+1. RNOH: 0.86.1; SDK: HarmonyOS 26.0.0 Release SDK; IDE: DevEco Studio 26.0.0 Release; ROM:7.0.0.100 SP9;
+2. RNOH: 0.84.2; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM: 6.0.0.120 SP7;
+3. RNOH: 0.82.1; SDK: HarmonyOS API Version 21 Release SDK; IDE: DevEco Studio 6.0.1.260; ROM: 6.0.0.130;
+4. RNOH：0.77.18-1; SDK：HarmonyOS 6.0.2.57 (API Version 22); IDE：DevEco Studio 6.0.1.112; ROM：5.1.1.45;
+5. RNOH：0.72.133-1; SDK：HarmonyOS 6.0.2.57 (API Version 22); IDE：DevEco Studio 6.0.1.112; ROM：5.0.0.102;
 
 ### 权限要求
 

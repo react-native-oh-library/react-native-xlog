@@ -4,6 +4,7 @@
       {
         name: 'default',
         signingConfig: 'default',
+        compileSdkVersion: '26.0.0',
         compatibleSdkVersion: '5.0.0(12)',
         runtimeOS: 'HarmonyOS'
       }
